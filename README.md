@@ -3,7 +3,7 @@
 
 ## 2027
 ### Challenge
-TODO
+[Pflanzbare Kartoffel-Bodensensoren mit Funk](https://www.farming-hackdays.ch/challenges/pflanzbare-kartoffel-bodensensoren-mit-funk)
 
 ### Team
 TODO
