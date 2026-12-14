@@ -3,7 +3,7 @@
 
 ## 2027
 ### Challenge
-[Pflanzbare Kartoffel-Bodensensoren mit Funk](https://www.farming-hackdays.ch/challenges/pflanzbare-kartoffel-bodensensoren-mit-funk) by Amewu & [@tamberg](https://github.com/tamberg)
+[Pflanzbare Kartoffel-Bodensensoren mit Funk](https://www.farming-hackdays.ch/challenges/pflanzbare-kartoffel-bodensensoren-mit-funk) challenge by Amewu & [@tamberg](https://github.com/tamberg)
 
 ### Team
 TODO
